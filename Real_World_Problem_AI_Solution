@@ -1,0 +1,109 @@
+Part 1 — Understand the Business Problem — 10 Points
+Choose one business problem from the following or from your domain:
+
+Credit Card Fraud Detection
+
+Answer:
+-What is the business problem?
+
+The business problem is trying to detect credit card transactions that are fraudulent before they cause financial losses. Credit card companies process lots of transactions everyday which makes it harder to detect shady transactions. People might use stolen credit card information to make unusual purchases compared to a customer’s normal spending habit. A fraud detection system can look at transactions and find transactions that could be fraudulent. This lets credit card companies know and they block the card from making a fraudulent purchase.
+
+-Why is this problem important to the organization?
+
+Credit card fraud is important because it can cause losses for the organization and credit card companies. If fraud is not detected quickly customers can lose money and the credit card company might have to provide refunds. Also if a company has frequent frauds it can damage its reputation which can cause customers to switch credit cards. Using AI to detect these fraudulent transactions can help companies find frauds faster and allow them to take action. This can help eliminate financial losses and protect customer’s trust in the company.
+
+-Who is affected by this problem?
+
+Customers - They can lose money or have their credit card information stolen.
+Credit Card Companies - They can lose money from these fraudulent transactions. Also they can lose their customer’s trust.
+
+
+Part 2 — Identify the Data — 10 Points
+Think about what information an AI system would need.
+Complete:
+
+-What data would you need?
+I would need transaction amount, date and time, location, and the customer’s past spending record. Also, I need historical transaction data showing whether transactions were fraud or real.
+
+-Where could the data come from?
+The data could come from the credit card company’s transaction records, customer account history, and even payment processors.
+
+-How much historical data might be useful?
+Several years of historical transaction data would be useful. This would give the model examples of both real and fraud data to find patterns.
+
+-What would be the most important variables?
+The most important variables would be the transaction amount, time, location, and the customer’s usual spending patterns.
+
+-What could be missing or inaccurate?
+Some data could be missing like the customer's location or the full transaction history. Other data could also be inaccurate because of wrong transaction amounts or duplicate records.
+
+
+Part 3 — Identify Features and Target — 10 Points
+Suppose you are building a machine learning system.
+
+-What information would you give the model?
+Transaction amount
+Date and Time
+Transaction location
+Merchant 
+Customer’s usual spending pattern
+Frequency of transactions
+
+-What would you want the model to determine?
+The model would determine whether a transaction is fraudulent or legitimate. The output will be Fraud or Not Fraud.
+
+
+Part 4 — Select the AI/ML Approach — 10 Points
+Answer the following.
+
+-Would you use supervised or unsupervised learning?
+Supervised Learning
+
+-Explain your choice.
+I would use supervised learning because the company has historical transaction data showing which transactions are fraud and which are real. The model can learn from these labeled examples to find patterns to identify fraud. It can then use these patterns to evaluate new transactions. This would help the credit card companies find new fraudulent transactions more quickly and accurately.
+
+-Would the problem involve classification or prediction?
+Classification
+
+-Explain your choice.
+This problem would involve classification because the model needs to put each transaction into a category. The two categories are fraudulent or legitimate. The model would look at the features and then decide which category it belongs to. This would allow the credit card companies to quickly find transactions that need further investigation.
+
+
+Part 5 — Data Quality and Business Impact — 10 Points
+
+-Identify three possible data-quality problems.
+Incorrect transaction amount or locations
+Missing transaction information
+Duplicate transaction records
+
+-What could happen if the data is poor?
+Poor data can cause the model to incorrectly find real transactions as fraud or miss actual fraud transactions. This could lead to customers having real purchases decline or fraud purchases going undetected. This would cause the credit card company to lose money and customer’s trust as a result. So that is why accurate and complete data is important for making accurate fraud detection decisions.
+
+
+Part 6 — Complete AI Solution Summary
+Complete this final section:
+
+-Business Problem
+Detect fraudulent credit card transactions and avoid major financial losses.
+
+-Data Needed
+Transaction Amount
+Date and Time
+Transaction location
+Merchant 
+Customer’s usual spending pattern
+
+-AI/ML Approach
+Using machine learning to analyze transactions and identify suspicious patterns.
+
+-Type of Learning
+Supervised Learning
+
+-Model Output
+Fraudulent Transaction / Legitimate Transaction	
+
+-Business Benefit
+The credit card companies can reduce fraud losses and keep their customers.
+
+-Potential Risk
+The model can incorrectly identify legitimate transactions as fraudulent or miss some actual fraudulent transactions.
