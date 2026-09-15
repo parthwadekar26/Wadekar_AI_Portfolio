@@ -1,0 +1,15 @@
+Think like an AI Designer
+
+For the Problem identified in previous assignment, Please complete the following.
+
+-What are the features?
+Transaction amount
+Date and Time
+Transaction Location
+Merchant
+Customer's usual spending pattern
+
+Identify the information that the model could use as inputs.
+
+-What is the label?
+We are trying to predict whether a transaction is fraudulent or legitimate. The model will predict fraud or not fraud.
