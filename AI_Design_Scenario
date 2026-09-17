@@ -13,3 +13,31 @@ Identify the information that the model could use as inputs.
 
 -What is the label?
 We are trying to predict whether a transaction is fraudulent or legitimate. The model will predict fraud or not fraud.
+
+-What outcome should the model learn to predict?
+
+-What would training data contain?
+The training data will contain transactions and their features and also whether they were flagged as fraud or not fraud. This will allow the model to learn and identify patterns which will help it determine whether a transaction is fraudulent or legitimate.
+
+-Why should testing data be kept separate?
+Testing data should be kept separate so that we can see how well the model works on transactions it has not seen before. Because if we use the training data as testing it might give more accurate answers than when using new data.
+
+-What could be a false positive?
+A false positive could be when the model predicts that a legitimate transaction is actually a fraud. For example, a customer makes a down payment on a house but the model incorrectly thinks that it is a fraud.
+
+-What could be a false negative?
+A false negative would be when the model predicts that a fraudulent transaction is actually legitimate. For example if someone uses a stolen credit card to make a purchase but the model fails to identify it is fraud.
+
+-Would precision or recall be more important?
+Recall would be more important because we want the model to find as many fraud transactions as possible. A false negative prediction could let a fraud transaction go through and could cause financial loss. But precision is also important because too many false positives can cause real transactions to be blocked.
+
+-Explain your reasoning.
+
+-What types of poor-quality data could affect this model?
+Poor quality data can have missing or false account data such as false transaction amount, missing location or merchant information, wrong date or times, and also wrong spending habit data. The model could also be affected if past transaction information is incorrect.
+
+-What could cause this model to overfit?
+The model can overfit if it’s trained on a small dataset or with a dataset that does not have enough different types of transactions. It is also possible that the data overfits by learning very specific patterns rather than learning general patterns that apply to new transactions.
+
+-What would make you trust—or not trust—the model's predictions?
+I would trust the model if it was tested on a large amount of data and if it made accurate predictions. I would also look at how many times the model predicts false positives and negatives. I will not trust the model if it makes errors such as identifying real transactions as fraud or missing any fraud transactions. To make sure the model gives out accurate results we need to regularly update the model because ways fraud is done can change over time.
