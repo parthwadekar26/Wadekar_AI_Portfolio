@@ -1,0 +1,251 @@
+Assignment: Exploring and Evaluating Generative AI
+Total: 50 Points
+Objective
+The goal of this assignment is to explore how Generative AI works, experiment with an
+AI tool, and evaluate its usefulness in a real-world scenario.
+Use an AI tool such as ChatGPT, Gemini, Claude, Microsoft Copilot, or another
+available AI assistant to complete the activities.
+Your work should demonstrate your understanding of Generative AI, practical
+application skills, critical thinking, and ability to evaluate AI-generated content.
+Part A: Understanding Generative AI — 10 Points
+Answer the following questions in your own words.
+Question 1: Generative AI vs. Traditional AI (2 points)
+Explain the difference between traditional AI and Generative AI. Give one real-world
+example of each.
+→ Traditional AI is designed to analyze data, find patterns, and make predictions or
+decisions based on training. An example of this is Tiktok recommendations based on
+watching history. Generative AI is designed to make new content like text, images, or
+code based on patterns learned from data. An example of this is Gemini producing code
+for your assignment.
+Question 2: Large Language Models (2 points)
+What is a Large Language Model (LLM)? Name two LLM families and identify the
+organizations that developed them.
+→ A LLM is an AI model that is trained on large amounts of data to understand and
+generate content. Two examples are Claude by Anthropic and ChatGPT by OpenAI.
+Question 3: Training and Inference (2 points)
+Explain the difference between training and inference. Provide a simple example of
+each.
+→ Training is when an AI model learns patterns from large amounts of data. An
+example of this is training an AI model using thousands of pictures of cats and dogs.
+Inference is when a trained AI model uses what it has learned to make predictions or
+generate answers. An example of this is an AI identifying whether a picture has a cat or
+a dog.
+Question 4: Tokens and Transformers (2 points)
+Explain what tokens are and describe, at a conceptual level, how transformers use
+attention to process relationships between words.
+→ Tokens are small pieces of text such as words that an AI model processes.
+Transformers help to understand the relationships between tokens by identifying which
+words are most important to each other based on the context.
+Question 5: AI Applications (2 points)
+Explain the difference between an LLM and an AI application. Give one example of an
+application that uses AI models.
+→ An LLM is an AI model trained to understand and generate human-like text. But an AI
+application is a program that uses AI models to do tasks for users. An example of an AI
+application is Grammarly which uses AI to check grammar and improve writing.
+Part B: Practical Generative AI Demonstration — 15 Points
+Use an AI tool to complete the following activities. Include your prompts and the
+resulting outputs in your submission.
+Activity: Writing — 3 Points
+Ask an AI tool to write a professional email to a customer whose online order has been
+delayed.
+Your prompt should specify the audience, purpose, tone, and any constraints.
+Include:
+● Your prompt.
+→ Write a professional email to a customer whose online order has been
+delayed. Apologize for the delay and update the customer. Use a polite and
+professional tone and keep the email short.
+● The AI-generated email.
+Subject: Update on Your Delayed Order
+Dear Customer,
+We apologize for the delay in processing your online order. We understand how
+frustrating it can be to wait for a delivery, and we appreciate your patience. Our
+team is working to get your order to you as soon as possible.
+Thank you for your understanding. Please contact us if you have any questions.
+Best regards,
+Customer Service Team
+● One improvement you would make and why.
+→ To improve this email I would add the customer's order number and be more
+specific about the delay. Also I would let them know when the order will arrive.
+Activity: Summarization — 3 Points
+Use the following passage:
+"A clothing retailer received an increasing number of customer complaints about
+incorrect sizing and zipper quality. Customers appreciated the comfortable fabric and
+fast delivery. Some customers also reported that the product photographs did not
+accurately represent the actual clothing colors. Management wants to identify the most
+important issues before planning product improvements."
+Ask an AI tool to summarize the passage in three bullet points.
+Include:
+● Your prompt.
+→ Summarize the following passage in three bullet points.
+● The generated summary.
+○ Customers complained about incorrect sizing, poor zipper quality, and
+clothing colors that did not match the product photographs.
+○ Customers liked the comfortable fabric and fast delivery.
+○ Management wants to identify the most important issues before planning
+product improvements.
+● An explanation of whether the summary accurately represents the
+original passage.
+→ The summary represents the original passage because it includes the main
+complaints, the positive feedback, and management's goal. It keeps the
+important information and makes the passage shorter.
+Activity: Data Analysis — 4 Points
+Analyze the following fictional sales data.
+Product Previous Month Current Month
+Laptop 100 90
+Tablet 80 92
+Headphones 120 96
+Keyboard 60 66
+Ask an AI tool to:
+● Calculate the change in sales for each product.
+● Calculate the percentage change for each product.
+● Identify the product with the largest percentage decline.
+● Explain one possible limitation of this analysis.
+Include the AI output and independently verify the calculations.
+Use this formula:
+Percentage change = ((Current Month − Previous Month) / Previous Month) × 100
+Prompt:
+→ Analyze the sales data for laptops, tablets, headphones, and keyboards. Calculate
+the change in sales and percentage change for each product using the formula
+provided. Identify the product with the largest percentage decline and explain one
+limitation of this analysis.
+AI output:
+Product Change in Sales Percentage Change
+Laptop - 10 - 10%
+Tablet + 12 + 15%
+Headphones - 24 - 20%
+Keyboard + 6 + 10%
+→ Headphones had the largest percentage decline with - 20%. One limitation of this
+analysis is that it only compares two months of sales data and does not explain why
+sales changed.
+Independent Verification:
+Laptop: ((90 - 100) / 100) * 100 = -10%
+Tablet: ((92 - 80) / 80) * 100 = 15%
+Headphones: ((96 - 120) / 120) * 100 = -20%
+Keyboard: ((66 - 60) / 60) * 100 = 10%
+All calculations are correct.
+Activity: Brainstorming — 3 Points
+Ask an AI tool to generate five low-cost ideas for reducing customer complaints about
+clothing sizes.
+For each idea, request a short explanation of its potential benefit.
+Include:
+● Your prompt.
+→ Generate five low cost ideas for reducing customer complaints about clothing
+sizes. For each idea give a short explanation of how it could help customers.
+● The five ideas.
+Improve the size chart: Provide accurate measurements so customers can
+choose the correct size.
+Add customer reviews: Let customers share whether clothing runs small, large,
+or true to size.
+Include model measurements: Show the model's height and the size they are
+wearing to help customers compare.
+Improve product descriptions: Explain the fit of each item, such as slim fit, loose
+fit, or oversized.
+Create a size guide: Provide simple instructions on how to measure yourself
+before ordering.
+● The idea you consider most practical and your reason for choosing it.
+→ I think improving the size chart is the best because it is low cost and helps
+customers choose the right size before ordering.
+Activity: Reasoning and Information Retrieval — 2 Points
+Ask an AI tool to explain why a retailer's sales might decline. Then ask it to identify what
+additional evidence would be needed to determine the actual cause.
+Include:
+● Two possible explanations.
+● One type of evidence that could support or reject each explanation.
+● One reliable source you could use to verify an important factual claim.
+Clearly distinguish between a possible explanation and a proven fact.
+Prompt:
+→ Explain two possible reasons why the retail sales might decline. For each
+explanation, give evidence that could support or reject it. Also, give one reliable source
+that could help verify an important factual claim.
+AI output:
+1. Possible explanation: Higher prices. Customers may be buying fewer products
+because prices have increased. Evidence such as price history and sales records
+before and after price changes could support or reject this explanation.
+2. Possible explanation: Poor product quality. Customers may be buying less because
+products have quality problems. Customer complaints, product reviews, and return
+records could help determine whether quality issues are affecting sales.
+Reliable source: The U.S. Census Bureau publishes retail sales data that can help
+verify whether broader retail sales are declining.
+My explanation:
+→ These are possible explanations and not proven facts because we do not have
+enough information to know the actual cause of the decline. Sales records, customer
+feedback, and return data would help find which explanation is more likely. The U.S.
+Census Bureau can provide information about overall retail trends but the retailer would
+still need its own data to identify the specific cause.
+Part C: Evaluating AI Output — 10 Points
+Select one response generated during Part B and critically evaluate it.
+→ I selected Data Analysis.
+Question 1: Accuracy — 2 Points
+Was the response correct? Identify the evidence you used to check it.
+→ The response was correct. I checked the percentage changes using the given
+formula and confirmed that laptops decreased by 10%, tablets increased by 15%,
+headphones decreased by 20%, and keyboards increased by 10%.
+Question 2: Context and Relevance — 2 Points
+Did the AI understand the task and follow your instructions? Explain.
+→ The AI understood the task and followed the instructions. It calculated the sales
+changes, found the percentage changes, found headphones as having the largest
+decline, and explained one limitation.
+Question 3: Limitations — 2 Points
+Identify one weakness, missing detail, unsupported assumption, or potential error in the
+response.
+→ One limitation is that the data only compares two months of sales. It does not explain
+why sales changed or consider other factors, such as prices or customer demand.
+Question 4: Hallucinations and Verification — 2 Points
+Did you identify any information that needed verification? Explain how you checked it. If
+you did not find an error, describe what you checked to establish confidence in the
+response.
+→ I did not find any errors in the calculations. I used the provided formula to check each
+percentage and saw that the results matched the AI's response.
+Question 5: Human Judgment — 2 Points
+Explain what you changed, rejected, or would verify before using the AI output in a real
+business situation.
+→ Before using the results in a real business situation I will look at sales data from more
+months and find why headphone sales declined. This would help the business make
+better decisions instead of relying on only two months of data.
+Part D: How Generative AI Systems Work — 15 Points
+Choose one AI application, such as ChatGPT, Gemini, Claude, Microsoft Copilot, or
+another Generative AI application.
+Question 1: Identify the System — 3 Points
+Provide the application's name, its developer, and the model family if you can identify it
+reliably. Explain the main purpose of the application.
+→ I chose ChatGPT by OpenAI. It uses the latest GPT model. The main purpose of
+ChatGPT is to answer questions, generate content, and help users with tasks such as
+writing, coding, and research.
+Question 2: Explain the Technology — 5 Points
+Describe how the application could use a language model, instructions, context, and
+tools to generate a response.
+Explain the roles of:
+● Training
+● Post-training
+● Inference
+● Context
+● External tools or data, where applicable
+Describe how these components contribute to the final response. Distinguish between
+capabilities of the model and capabilities provided by the surrounding application.
+→ ChatGPT uses a language model to understand questions and generate answers.
+Training is when the model learns from large amounts of data, and post-training helps it
+give better answers and follow instructions. Inference is when the model uses what it
+has learned to answer a question. Context helps ChatGPT understand what the user is
+asking. It can also use tools like web search to find current information. The model
+generates the answers while the ChatGPT application provides the interface and tools
+that help it respond.
+Question 3: Draw a System Diagram — 4 Points
+Create a simple diagram illustrating how a user request becomes an AI-generated
+response.
+Your diagram should include:
+● User input or prompt
+● AI application
+● Language model
+● Context or data, where applicable
+● Generated output
+● Human review
+You may draw the diagram using PowerPoint, Word, a diagramming tool, or a clearly
+labeled hand-drawn figure.
+Question 4: Model vs. Application — 3 Points
+Explain the difference between a foundation model, an LLM, and an AI application.
+Give an example illustrating how a model can be used as part of a larger application.
+→ A foundation model is an AI model trained on large amounts of data that can be used
+for different tasks. An LLM is a type of foundation model that focuses on understanding
+and generating language. An AI application is a program that uses AI models to help
+users complete tasks. For example ChatGPT is an AI application that uses GPT models
+to answer questions.
