@@ -1,0 +1,61 @@
+Build a Generative AI Assistant
+50 points
+Google Colab
+Individual assignment
+Objective: Use pretrained AI models to solve practical business problems and evaluate
+the results.
+Part A — Text summarization (10 points)
+Modify the FLAN-T5 code to summarize a business report of your choice.
+Print the input report and the generated summary.
+Explain whether the summary preserves the key information.
+→ The generated report does not preserve the original information. It incorrectly says
+that October revenue was $28,000 instead of $35,000. It also leaves out important details
+like customer satisfaction, the best-selling product, and the long waiting times. The
+model also did not follow the request of creating 3 bullet points. This shows that
+FLAN-T5 can make mistakes when summarizing information so it is important to check
+the accuracy before businesses start using it.
+Part B — Text generation (10 points)
+Use GPT-2 to generate a product description or advertisement.
+Test two different prompts.
+Compare the outputs and explain which is more useful.
+→ The first advertisement described the cafe's atmosphere, outdoor patio, and coffee,
+making it sound like a comfortable place to visit. The second advertisement focused
+more on morning coffee and seasonal drinks. I think the first advertisement is more
+useful because it gives customers a better idea of what the cafe offers and what the
+atmosphere is like. Both advertisements had some confusing sentences, so they would
+need editing before being used for real marketing. I also noticed that the advertisements
+were incomplete and included some information that did not make sense.
+Part C — Image generation (10 points)
+Use Stable Diffusion to generate a product image.
+Test two different prompts.
+Display both images and explain the differences.
+IMAGE 1 — Coffee and pastries IMAGE 2 — New York Cafe interior
+→ The first prompt generated an image focused on coffee and pastries, while the second
+prompt generated an image of a cozy coffee shop. The first image is more useful for
+advertising the cafe's products while the second is better for showing the atmosphere of
+the cafe. Changing the prompts created two different images for different marketing
+purposes.
+Part D — Evaluation and responsible AI (15 points)
+Answer the following questions:
+Which model generated the most useful output for your business scenario, and why?
+→ I think Stable Diffusion generated the most useful output because it created images
+that could help New York Cafe advertise its products and attract customers. The images
+can be used for social media and marketing.
+How did changing the prompts affect the outputs?
+→ Changing the prompts created different results. GPT-2 generated two different
+advertisements, one focusing on the cafe's atmosphere and the other focusing on coffee
+and seasonal drinks. Stable Diffusion also created different images based on the
+descriptions I provided.
+Identify one limitation or possible error in the generated text or image.
+→ One limitation I noticed was that GPT-2 generated confusing and repetitive sentences.
+The advertisements also included information that did not make sense and were
+incomplete.
+Would you use these outputs directly in a real business? Explain what human review is needed.
+→ I would not use the outputs directly without reviewing them first. You should check the
+information, fix sentences, and make sure the images accurately represent the cafe. This
+would help make sure the advertisements look professional and give correct information
+to customers.
+Part E — Submission quality (5 points)
+Submit a working Colab notebook with code, outputs, and clear explanations.
+Include your name and a short conclusion.
+Submission: Upload your Colab notebook and share colab link when you submit.
