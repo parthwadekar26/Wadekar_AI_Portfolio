@@ -1,0 +1,180 @@
+Assignment: K-Means, Hierarchical Clustering, and PCA Using a Kaggle Dataset
+Total: 50 Points
+Objective
+Select a real-world dataset from Kaggle and use Python in Google Colab to perform:
+● K-Means Clustering
+● Hierarchical Clustering
+● Principal Component Analysis (PCA)
+● Data visualization
+The goal is to use the same machine-learning workflow demonstrated in class, but
+apply it to a dataset of your own choice.
+Part 1: Select a Dataset — 5 Points
+Choose a dataset from Kaggle that contains multiple numerical features suitable for
+clustering.
+Your dataset should have enough observations to produce meaningful clusters.
+Submit:
+● Kaggle dataset name
+Wine Quality Dataset
+● Kaggle dataset link
+https://www.kaggle.com/datasets/yasserh/wine-quality-dataset
+● Brief description of what the dataset represents
+The dataset has information about Portuguese red wine samples, including
+their chemical properties and quality ratings. It has numerical
+measurements such as acidity, residual sugar, alcohol content, density,
+and pH.I chose this dataset because it has numerical features that can be
+used to identify groups of wines with similar characteristics using K-Means
+clustering, hierarchical clustering, and PCA.
+● Number of rows and columns
+Number of Rows: 1144
+Number of Columns: 13
+Avoid datasets that are primarily text, images, or categorical data.
+Part 2: Google Colab and Google Drive — 5 Points
+Create a Google Colab notebook and connect it to Google Drive.
+Your notebook should:
+1. Mount Google Drive.
+2. Store your Kaggle CSV file in Google Drive.
+3. Read the dataset from Google Drive using Pandas.
+4. Display the first few rows of the dataset.
+The notebook should run successfully from beginning to end.
+Part 3: Data Preparation — 10 Points
+Prepare the dataset for machine learning.
+● Select appropriate numerical features for the analysis.
+● Check the structure of the selected data.
+● Standardize the selected features using StandardScaler.
+Include a short explanation such as:
+"I selected these features because they are relevant to identifying similarities between
+the observations."
+Also explain why standardization is important before clustering.
+I selected 11 numerical features related to the chemical properties of wine
+because they help identify similarities between wine samples. I excluded Id
+because it is just an identifier and quality because I want to cluster wines based
+on their chemical properties. I used StandardScaler to standardize the features
+because they have different scales. This prevents features with larger values from
+having too much influence on the clustering results.
+Part 4: K-Means Clustering — 10 Points
+Apply K-Means clustering to your dataset.
+Your analysis must:
+● Choose an appropriate number of clusters.
+● Explain why you selected that number.
+● Train the K-Means model.
+● Assign each observation to a cluster.
+● Add the cluster assignment to your DataFrame.
+● Display the clustering results.
+Create a scatter plot showing your K-Means clusters.
+Clearly label:
+● X-axis
+● Y-axis
+● Plot title
+Briefly explain what the clusters represent in the context of your dataset.
+The clusters represent groups of wines with similar chemical properties. Wines
+within the same cluster have more similar characteristics, while wines in different
+clusters have different chemical compositions.
+Part 5: Hierarchical Clustering — 8 Points
+Apply Agglomerative Hierarchical Clustering to the same standardized dataset.
+Your analysis must:
+● Use an appropriate number of clusters.
+● Assign observations to hierarchical clusters.
+● Add the cluster assignments to your DataFrame.
+● Display the results.
+Create a scatter plot showing the hierarchical clusters.
+Explain whether the groups are similar to or different from the K-Means results.
+The hierarchical clustering results may be similar to K-Means because both
+methods group wines based on their chemical properties. However, some wines
+may belong to different clusters because the two algorithms use different
+methods to form groups.
+Part 6: PCA — 8 Points
+Apply Principal Component Analysis (PCA) to your standardized dataset.
+Your code should:
+● Reduce the selected features to two principal components.
+● Add PC1 and PC2 to your DataFrame.
+● Display the explained variance ratio.
+● Calculate the total variance explained by PC1 and PC2.
+Create a PCA scatter plot using:
+● PC1 on the x-axis
+● PC2 on the y-axis
+Use your K-Means cluster assignments to distinguish the groups in the visualization.
+Explain what the PCA plot shows.
+The plot shows how wine samples are distributed based on their chemical
+properties. Samples that appear close together have more similar characteristics,
+while samples farther apart are more different. The explained variance tells us
+how much of the original data's information is represented by the two
+components.
+Part 7: Interpretation — 4 Points
+Write a short conclusion addressing:
+1. What did the K-Means clusters reveal?
+2. What did hierarchical clustering reveal?
+3. How much variation was captured by PC1 and PC2?
+4. What did PCA help you understand about the dataset?
+Focus on the meaning of your results rather than simply describing the code.
+K-Means grouped wines based on similarities in their chemical properties.
+Hierarchical clustering also identified groups of similar wines, although some
+assignments may differ from K-Means. PC1 and PC2 gave 45.77% of the total
+variation in the dataset. PCA helped me visualize the clusters in two dimensions
+and understand how the wine samples differ based on their chemical properties.
+OUTPUT:
+First 5 rows:
+fixed acidity volatile acidity citric acid residual sugar chlorides \
+0 7.4 0.70 0.00 1.9 0.076
+1 7.8 0.88 0.00 2.6 0.098
+2 7.8 0.76 0.04 2.3 0.092
+3 11.2 0.28 0.56 1.9 0.075
+4 7.4 0.70 0.00 1.9 0.076
+free sulfur dioxide total sulfur dioxide density pH sulphates \
+0 11.0 34.0 0.9978 3.51 0.56
+1 25.0 67.0 0.9968 3.20 0.68
+2 15.0 54.0 0.9970 3.26 0.65
+3 17.0 60.0 0.9980 3.16 0.58
+4 11.0 34.0 0.9978 3.51 0.56
+alcohol quality Id
+0 9.4 5 0
+1 9.8 5 1
+2 9.8 5 2
+3 9.8 6 3
+4 9.4 5 4
+Selected Features:
+fixed acidity volatile acidity citric acid residual sugar chlorides \
+0 7.4 0.70 0.00 1.9 0.076
+1 7.8 0.88 0.00 2.6 0.098
+2 7.8 0.76 0.04 2.3 0.092
+3 11.2 0.28 0.56 1.9 0.075
+4 7.4 0.70 0.00 1.9 0.076
+free sulfur dioxide total sulfur dioxide density pH sulphates \
+0 11.0 34.0 0.9978 3.51 0.56
+1 25.0 67.0 0.9968 3.20 0.68
+2 15.0 54.0 0.9970 3.26 0.65
+3 17.0 60.0 0.9980 3.16 0.58
+4 11.0 34.0 0.9978 3.51 0.56
+alcohol
+0 9.4
+1 9.8
+2 9.8
+3 9.8
+4 9.4
+K-Means Results:
+quality alcohol volatile acidity KMeans_Cluster
+0 5 9.4 0.70 4
+1 5 9.8 0.88 4
+2 5 9.8 0.76 4
+3 6 9.8 0.28 2
+4 5 9.4 0.70 4
+5 5 9.4 0.66 4
+6 5 9.4 0.60 4
+7 7 10.0 0.65 4
+8 7 9.5 0.58 4
+9 5 9.2 0.58 4
+Hierarchical Clustering Results:
+quality alcohol volatile acidity Hierarchical_Cluster
+0 5 9.4 0.70 4
+1 5 9.8 0.88 2
+2 5 9.8 0.76 2
+3 6 9.8 0.28 1
+4 5 9.4 0.70 4
+5 5 9.4 0.66 4
+6 5 9.4 0.60 2
+7 7 10.0 0.65 4
+8 7 9.5 0.58 4
+9 5 9.2 0.58 2
+Explained Variance:
+[0.28692345 0.17075104]
+Total Variance Explained:
+0.45767448472769046
