@@ -1,0 +1,196 @@
+Part 1: Select a Dataset — 5 Points
+Choose a dataset from Kaggle that interests you.
+Provide:
+1. Dataset name
+Loan Approval Classification Dataset
+2. Kaggle source/link
+https://www.kaggle.com/datasets/taweilo/loan-approval-classification-data
+3. Number of rows
+45000
+4. Number of columns
+14
+5. Brief description of the dataset
+This dataset has information about people who applied for loans. It has
+employment, financial, credit related information like age, education,
+annual income, employment experience, home ownership, loan amount,
+loan purpose, interest rate, credit history, and credit score.
+6. What outcome you want your model to predict
+I want the model to predict whether a loan application will be approved.
+0 = Loan not approved.
+1 = Loan approved.
+Part 2: Understand Your Dataset — 7 Points
+Explore your dataset and answer:
+1. What does each row represent?
+Each row represents one individual loan application. The rows contain
+information about the applicant like their age, income, employment
+experience, home ownership, loan amount, loan purpose, interest rate,
+credit history, and credit score. The row also has the outcome of the loan
+application in loan_status.
+2. What are the important columns?
+The important columns are:
+person_age - Applicant’s age.
+person_gender - Applicant’s gender.
+person_education - Applicant’s education level.
+person_income - Applicant’s annual income.
+person_emp_exp - Applicant’s employment experience.
+person_home_ownership - Applicant’s home ownership status.
+loan_amnt - Amount of loan requested.
+loan_intent - Purpose of the loan.
+loan_int_rate - Interest rate of the loan.
+loan_percent_income - Loan amount relative to applicant’s income.
+cb_person_cred_hist_length - Length of the applicant’s credit history.
+credit_score - Applicant’s credit score.
+previous_loan_defaults_on_file - Has previous loan defaults.
+loan_status - Whether the loan was approved.
+3. Which columns could be useful for making predictions?
+Income, employment experience, loan amount, loan interest rate, loan
+percentage of income, credit history length, credit score, and previous loan
+defaults are useful for making predictions.
+4. What is your target variable?
+The target variable is loan_status.
+0 = Loan not approved.
+1 = Loan approved.
+5. How many observations belong to each target class?
+The dataset has 45000 observations.
+Loan not approved has 35000 observations which is 77.78% of the data and
+loan approved has 10000 observations which is 22.22% of the data.
+6. Are there missing values?
+No, there are no missing values in this dataset.
+7. Are there any columns that should not be used for prediction? Explain why.
+Yes, the loan_status should not be used for prediction because it is the
+target variable.
+Part 3: Identify Features and Target — 5 Points
+Identify:
+Features
+What information will the model use to make its prediction?
+person_income
+person_emp_exp
+credit_score
+loan_amnt
+loan_percent_income
+cb_person_cred_hist_length
+Target
+What outcome is the model trying to predict?
+The model is trying to predict loan_status.
+Explain why you selected your features.
+I selected these features because they are all numerical values and they provide
+information about the applicant’s financial situation, employment experience,
+credit history, and loan details. For example, income and credit score can
+determine an applicant's ability to repay a loan. While the loan amount and loan
+to income percentage provide information about the size of the loan compared
+with the applicant's income. These numerical features can therefore be used by
+the decision tree model to predict the loan approval status.
+Part 4: Prepare the Data — 8 Points
+Prepare your dataset so it can be used by a machine learning model.
+Address the following:
+● Missing values
+I checked the dataset for missing values and found none. So no need to
+remove or add data.
+● Categorical variables
+I will not be using any categorical variables like person_gender,
+person_education, person_home_ownership, loan_intent. This allows the
+Decision Tree model to work directly with numerical data.
+● Non-numeric information
+All non numeric information will be excluded for the model’s features.
+● Duplicate records, if applicable
+I checked the dataset for duplicate records and found none so no records
+need to be removed.
+● Unnecessary columns
+I also removed the columns that were not numerical features.
+● Any other data-quality issues
+I checked the data for quality issues and since there were no missing or
+duplicate values there were no issues with the dataset. It is now ready for
+the next step.
+For every major decision, explain what you did and why.
+Part 5: Training and Testing Data — 5 Points
+Divide your dataset into:
+● Training data - 80% of the dataset which is 36000 records.
+● Testing data - 20% of the dataset which is 9000 records.
+Answer:
+Why should we keep testing data separate from training data?
+Also report how much data you used for training and testing.
+The testing data should be kept separate so that we can see how well the
+Decision Tree model performs on data that it has never seen before. The training
+data is used to teach the model patterns in the dataset and the testing data is
+used to see how accurately the model can make predictions on new data.
+Part 6: Build the decision tree Model — 8 Points
+Build a L model using your selected features.
+Your notebook should clearly show:
+1. The model being created
+2. The model being trained
+3. Predictions being generated
+4. The predicted results
+Explain in your own words:
+What is a decision tree and why is it appropriate for your problem?
+A decision tree is a machine learning model that makes predictions by splitting
+data based on different features and following a series of decisions until it gives
+an outcome. It is appropriate for this problem because it can use factors such as
+income, credit score, and loan amount to find patterns and predict whether a loan
+will be approved.
+Part 7: Evaluate Your Model — 9 Points
+Evaluate your model using:
+Accuracy
+Report your model's accuracy.
+The model’s accuracy is 83.84%.
+Confusion Matrix
+Show and explain your confusion matrix.
+[6673] [317]
+[1137] [873]
+Identify:
+● True Positives - 873
+● True Negatives - 6673
+● False Positives - 317
+● False Negatives - 1137
+Precision
+Report and explain your precision.
+The model’s precision is 73.36%. This means that when the model predicted that
+a loan would be approved and it was correct about 73.36% of the time.
+Recall
+Report and explain your recall.
+The model’s recall is 43.43%. This means that the model correctly identified about
+43.43% of the loans that were actually approved.
+F1-Score
+Report and explain your F1-score.
+The model’s F1-score is 54.56%. The F1-score is a mix of precision and recall into
+one measure and gives the model’s performance.
+Then answer:
+Which metric is most important for your particular problem, and why?
+For this problem recall is the most important because it measures how well the
+model identifies loans that are actually approved. A higher recall would mean that
+the model is missing fewer approved loans.
+Part 8: Make a New Prediction — 4 Points
+Create one hypothetical new observation based on your dataset.
+Use your trained model to predict which class this observation belongs to.
+Income: $60,000
+Employment experience: 5 years
+Credit score: 700
+Loan amount: $10,000
+Loan-to-income percentage: 17%
+Credit history: 8 years
+Based on the given features the model predicts that the customer will be
+approved for the loan with a probability of 88.07%.
+For example:
+Based on the customer's age, income, and credit score, the model predicts that the
+customer will be approved for the loan.
+Also show the probability associated with the prediction and explain what that
+probability means.
+Part 9: Reflection — 4 Points
+Answer the following:
+1. What did your model predict?
+The model predicted whether a loan application would be approved or not
+approved based on the applicant's financial and credit information.
+2. How well did the model perform?
+The model had an 83.84% accuracy and the recall was 43.43% meaning it
+missed some loans that were actually approved.
+3. What did you learn from the confusion matrix?
+The model correctly predicted 6,673 not approved loans and 873 approved
+loans. But it missed 1,137 approved loans which shows that the model had
+difficulty identifying some approved loans.
+4. What are two limitations of your model?
+One limitation is that I only used six features from the dataset. Another
+limitation is that the Decision Tree had a maximum depth of 3, which may
+limit how many patterns the model can learn.
+5. If you had more time, what would you do to improve the model?
+I would test different Decision Tree settings and include more useful
+features from the dataset. I would also compare the Decision Tree with
+other machine learning models
