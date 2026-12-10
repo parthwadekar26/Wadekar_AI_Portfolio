@@ -1,0 +1,193 @@
+Part 1: Select a Dataset — 5 Points
+Choose a dataset from Kaggle that interests you.
+Provide:
+1. Dataset name
+Bank Customer Churn Dataset
+2. Kaggle source/link
+https://www.kaggle.com/datasets/gauravtopre/bank-customer-churn-dataset
+3. Number of rows
+10000
+4. Number of columns
+12
+5. Brief description of the dataset
+The Bank Customer Churn Dataset has information about 10000 bank
+customers. The dataset has the following information: credit score,
+country, gender, age, tenure, account balance, number of products, credit
+card, membership status, and estimated salary. The dataset also has a
+churn value that shows whether a customer left the bank. We can use this
+dataset to see if a customer is likely to leave the bank.
+6. What outcome you want your model to predict
+The model will predict whether a customer is likely to leave the bank.
+0 = Will not leave.
+1 = Will leave.
+Part 2: Understand Your Dataset — 7 Points
+Explore your dataset and answer:
+1. What does each row represent?
+Each row represents a bank customer and it contains information about the
+customer’s financials. Also it has information if the customer left the bank
+or not.
+2. What are the important columns?
+The important columns are credit_score, country, gender, age, tenure,
+balance, products_number, credit_card, active_member, and
+estimated_salary. These columns give information about the customer's
+financial situation and show their relationship with the bank.
+3. Which columns could be useful for making predictions?
+The columns that could be used for making predictions are credit_score,
+country, gender, age, tenure, balance, products_number, credit_card,
+active_member, and estimated_salary.
+4. What is your target variable?
+The churn column is the target variable. A value of 0 means the customer
+did not leave the bank, while a value of 1 means the customer left the bank.
+5. How many observations belong to each target class?
+There are 7963 customers who did not churn and 2037 customers who
+churned.
+6. Are there missing values?
+No. There are no missing values in this dataset.
+7. Are there any columns that should not be used for prediction? Explain why.
+The customer_id column should not be used for prediction because it is
+just an unique identifier for each customer and its value does not impact
+whether a customer churns or not. Therefore it will be removed from the
+training model.
+Part 3: Identify Features and Target — 5 Points
+Identify:
+Features
+What information will the model use to make its prediction?
+● credit_score - Gives information about the customer’s financial profile.
+● country - Captures differences between customer groups in different locations.
+● gender - Gives demographic information.
+● age - May be related to differences in customer behavior.
+● tenure - Shows how long the customer has been with the bank.
+● balance - Gives information about the customer’s account.
+● products_number - Shows how many bank products the customer uses.
+● credit_card - Shows if the customer has a bank credit card.
+● active_member - Shows if the customer actively uses the bank.
+● estimated_salary - Gives additional financial information.
+Target
+What outcome is the model trying to predict?
+● churn - 0 means customer did not churn and 1 means customer churned.
+Explain why you selected your features.
+Part 4: Prepare the Data — 8 Points
+Prepare your dataset so it can be used by a machine learning model.
+Address the following:
+● Missing values
+There were no missing values in the dataset. No need to change the data or
+remove rows.
+● Categorical variables
+The country and gender columns contain categorical information. We will
+exclude this from our model.
+● Non-numeric information
+The country and gender columns are non numerical information so they
+will not be used as prediction features.
+● Duplicate records, if applicable
+There were no duplicate records in the dataset. So no records need to be
+removed.
+● Unnecessary columns
+I removed the customer_id column because it is only a unique identifier
+and it does not provide important information for predicting customer
+churn.
+● Any other data-quality issues
+No other issues were found for the data.
+For every major decision, explain what you did and why.
+Part 5: Training and Testing Data — 5 Points
+Divide your dataset into:
+● Training data
+● Testing data
+Answer:
+Why should we keep testing data separate from training data?
+The testing data should be kept separate from the training data so that we can
+see how our model performs on data that it has never seen before. This will help
+us see whether the model can make accurate predictions on new customers
+instead of only performing good on data that it was already trained on.
+Also report how much data you used for training and testing.
+I used 80% of the dataset for training and 20% of the data for testing. The dataset
+contains 10000 data points so out of that 8000 will be used for training and 2000
+will be for testing.
+Part 6: Build the Logistic Regression Model — 8 Points
+Build a Logistic Regression model using your selected features.
+Your notebook should clearly show:
+1. The model being created
+2. The model being trained
+3. Predictions being generated
+4. The predicted results
+Explain in your own words:
+What is Logistic Regression and why is it appropriate for your problem?
+Logistic Regression is a machine learning algorithm used to predict the
+probability of an outcome. It is appropriate for my problem because I am trying to
+predict if the customer is likely to churn which is 1 and if the is not going to churn
+0 based on information such as their credit score, age, balance, tenure, and other
+features.
+Part 7: Evaluate Your Model — 9 Points
+Evaluate your model using:
+Accuracy
+Report your model's accuracy.
+80.8 %
+Confusion Matrix
+Show and explain your confusion matrix.
+1559 | 336
+48 | 57
+Identify:
+● True Positives = 1559
+● True Negatives = 57
+● False Positives = 48
+● False Negatives = 336
+The confusion matrix shows that the model correctly identified 1559 customers
+who did not churn and 57 customers who did churn. The model incorrectly
+predicted that 48 customers would churn when they did not also the model
+predicted that 336 customers would not churn when they actually did.
+Precision
+Report and explain your precision.
+54.29%
+Precision measures how often the customers predicted to churn actually
+churned. In this model, if it predicted that a customer would churn it was correct
+about 54.29% of the time.
+Recall
+Report and explain your recall.
+14.50%
+Recall measures how many of the customers who actually churned were correctly
+identified by the model. The model correctly identified about 14.50% of the
+customers who actually churned.
+F1-Score
+Report and explain your F1-score.
+22.89%
+The F1-score combines precision and recall into one. The model's F1-score is
+22.89% which reflects the relatively low recall of the model.
+Then answer:
+Which metric is most important for your particular problem, and why?
+For my problem I think recall is the most important because it measures how well
+the model finds who actually churn. Missing a customer who is likely to leave
+could mean that the bank loses an opportunity to take action. That's why finding
+as many actual churners as possible is important.
+Part 8: Make a New Prediction — 4 Points
+Create one hypothetical new observation based on your dataset.
+Use your trained model to predict which class this observation belongs to.
+Hypothetical Customer:
+Feature Value
+Credit Score 650
+Age 45
+Tenure 5
+Balance $100,000
+Products Number 1
+Credit Card Yes (1)
+Active Member No (0)
+Estimated Salary $80,000
+Also show the probability associated with the prediction and explain what that
+probability means.
+This means the model estimates that this customer has a 38.1% chance of
+churning based on the information provided.
+Part 9: Reflection — 4 Points
+Answer the following:
+1. What did your model predict?
+The model predicted whether a customer would churn or not churn based
+on the customer's financial data in the dataset.
+2. How well did the model perform?
+The model had 80.80% accuracy, but its recall was only 14.50%, meaning it
+missed many customers who actually churned.
+3. What did you learn from the confusion matrix?
+The model had 1559 true negatives and 57 true positives but it also had 336
+false negatives. This means it missed many customers who churned.
+4. What are two limitations of your model?
+The model has low recall and may be affected by class imbalance.
+5. If you had more time, what would you do to improve the model?
+I could use more data to train the model which could improve the model’s
+accuracy. Also using data that is irregular can help the model learn better
+which can improve the accuracy.
